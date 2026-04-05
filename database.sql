@@ -1,0 +1,10 @@
+CREATE DATABASE IF NOT EXISTS Guincho;
+
+USE Guincho;
+
+CREATE TABLE IF NOT EXISTS chamados (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    cliente VARCHAR(100),
+    problema VARCHAR(255),
+    status VARCHAR(50)
+);
